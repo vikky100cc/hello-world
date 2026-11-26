@@ -4,7 +4,7 @@ pipeline {
 
     stages {
  
-        stage('Checkout Info') {
+        stage('Checkout Info by Vicky') {
 
             steps {
                
